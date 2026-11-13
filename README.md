@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Sangamithra.R | **Reg. No.:** |26001739 |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
