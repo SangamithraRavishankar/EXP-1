@@ -2,7 +2,7 @@
 
 | **Name:** |Sangamithra.R | **Reg. No.:** |26001739 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 9.10.2026| **Batch / Section:** | 26ODJ153|
 
 ---
 
@@ -70,13 +70,15 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-*[ Paste the Proteus KVL simulation screenshot here ]*
+<img width="825" height="554" alt="Screenshot 2026-10-09 155857" src="https://github.com/user-attachments/assets/96dc89af-e78f-4e89-87cb-3fe5203f29d5" />
+
 
 **Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
 
-*[ Paste the Proteus KCL simulation screenshot here ]*
+<img width="825" height="554" alt="Screenshot 2026-10-09 155857" src="https://github.com/user-attachments/assets/a1d68bca-125d-4e32-bb6c-f07820771215" />
+
 
 **Figure 4:** Proteus simulation of KCL circuit
 
@@ -84,23 +86,8 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL – Voltage measurements
 
-| S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
-
 ### B. KCL – Current measurements
 
-| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
-| 4 | | | | | | |
-| 5 | | | | | | |
 
 ## CALCULATIONS
 
